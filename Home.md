@@ -1,3 +1,3 @@
 Welcome to the gcas_timesheet_php_website wiki!
 
-Some background information on this project.
+Some [background](https://github.com/pavulon18/gcas_timesheet_php_website/wiki/Project-Background) information on this project.
