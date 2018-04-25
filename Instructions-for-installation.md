@@ -1,7 +1,9 @@
-Requirements for this project:
-PHP 7.x (This project has not been tested on earlier versions.)
-Apache 2.4 with RewriteRules Mod enabled
-MySQL 5.7 or compatible database (the included .sql file was built with MySQL 5.7.  If you want to use another database system, it will be your responsibility to convert the .sql file to your system's needed format)
+# Requirements for this project:
+* PHP 7.x (This project has not been tested on earlier versions.)
+* Apache 2.4 with RewriteRules Mod enabled
+* MySQL 5.7 or compatible database (the included .sql file was built with MySQL 5.7.  If you want to use another database system, it will be your responsibility to convert the included .sql file to your system's needed format)
+
+# Instructions
 
 1. clone the repo to you local environment ([Instructions](https://help.github.com/articles/cloning-a-repository/) for Cloning)
 1. change the file named "config_example.php" to "config.php".  Edit this file entering the information appropriate for your environment.
